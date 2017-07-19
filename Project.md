@@ -7,10 +7,10 @@
 ###__Community (Discussion Group, Reviews, Videos, Tutorials)
 
 ## Users:
-###__Consumer
-###__Seller
-###__Admin
-####Goals:
+### __Consumer
+### __Seller
+### __Admin
+#### Goals:
     __Add/ Approve / Delete Video Game Profile
     __Delete Consumer
     __Add / Approve / Delete Reviews
