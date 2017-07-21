@@ -25,6 +25,8 @@
     * Add other Players as friends
     * Follow Sellers
     * Join Discussion Boards
+    * Favorite Games
+    * Create Wish list
 
 ## Relation with Users:  
  * Admin
