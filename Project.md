@@ -28,19 +28,17 @@
 
 ## Relation with Users:  
  * Admin
-   * Delete / Ban Consumers/Sellers  
+   * Delete / Ban Players  
    * Approve / Delete Sellers  
- * Admin
-   * Delete / Ban Consumers/Sellers  
-   * Approve / Delete Sellers  
- * Admin
-   * Delete / Ban Consumers/Sellers  
-   * Approve / Delete Sellers  
+ * Players
+   * Follow Sellers  
+   * Add and Interact with other Players  
 
 ## Relation with domain objects:
 * Admin
   * Monitor Community
-* Admin
-  * Monitor Community
-* Admin
-  * Monitor Community
+* Player
+  * Buy Games
+  * Interact with Community
+* Seller
+  * Sell Video Games
