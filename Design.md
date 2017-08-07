@@ -1,3 +1,3 @@
 ![Class Diagram](https://github.com/abhilash156/kadupatil-abhilash-webdev/blob/master/images/Class%20Diagram.png)
 
-Player user can buy new games, comment, review and follow game pages. They can also interact with other Players using Community. A Community consists on Game Pages and generic discussion Forums. Communities is managed and monitored by Moderators. Seller user can create new pages and sell their products to Players
+Player user can buy new games, comment, review and follow game pages. They can also interact with other Players using Community. A Community consists on Game Pages and generic discussion Forums. Communities is managed and monitored by Moderators. Seller (Developers) user can create new pages and sell their products to Players
