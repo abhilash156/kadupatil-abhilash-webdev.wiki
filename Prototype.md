@@ -1,4 +1,4 @@
-1) User -> Game relationship
+1) User -> Game relationship  
   a) Login as user  
   b) Navigate to any Game Page  
   c) Click on Follow to follow the page  
